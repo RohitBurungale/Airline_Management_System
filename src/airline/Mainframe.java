@@ -1,8 +1,8 @@
 package airline;
 
-import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
+import javax.swing.*;
 
 public class Mainframe extends JFrame implements ActionListener {
     
@@ -51,20 +51,29 @@ public class Mainframe extends JFrame implements ActionListener {
         return btn;
     }
     
-    public void actionPerformed(ActionEvent e) {
-        if (e.getSource() == addCustomerBtn) {
-            new Add_Customer();  // ← CHANGED THIS LINE!
-        }  else if (e.getSource() == flightInfoBtn) {
-    new Flight_Info();
-        } else if (e.getSource() == bookFlightBtn) {
-    new Book_Flight();
-        } else if (e.getSource() == journeyDetailsBtn) {
-            JOptionPane.showMessageDialog(null, "Journey Details - Coming Soon!");
-        } else if (e.getSource() == cancelTicketBtn) {
-            JOptionPane.showMessageDialog(null, "Cancel Ticket - Coming Soon!");
-        } else if (e.getSource() == paymentBtn) {
-            JOptionPane.showMessageDialog(null, "Payment Details - Coming Soon!");
-        } else if (e.getSource() == exitBtn) {
+    public void actionPerformed(ActionEvent e)
+ {
+        if (e.getSource() == addCustomerBtn) 
+            {
+                   new Add_Customer();  // ← CHANGED THIS LINE!
+        }  
+        else if (e.getSource() == flightInfoBtn)
+             {
+                  new Flight_Info();
+        } 
+        else if (e.getSource() == bookFlightBtn)
+             {
+                      new Book_Flight();
+        } 
+            else if (e.getSource() == journeyDetailsBtn)
+                 {
+                        new Journey_Details();
+        } else if (e.getSource() == cancelTicketBtn)
+             {
+                      new Cancel();
+  } else if (e.getSource() == paymentBtn) {
+                 new Payment_Details();
+ } else if (e.getSource() == exitBtn) {
             System.exit(0);
         }
     }
